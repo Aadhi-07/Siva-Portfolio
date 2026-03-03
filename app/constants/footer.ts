@@ -2,33 +2,21 @@ import { FooterLink } from "../types";
 
 export const FOOTER_LINKS: FooterLink[] = [
   {
-    name: 'LinkedIn',
-    hoverText: 'Connect with me',
-    icon: 'icons/linkedin.svg',
-    url: 'https://www.linkedin.com/in/mohit-virli-4780b6112/',
+    name: "Email",
+    hoverText: "sivabalanjayaraman23@gmail.com",
+    icon: "icons/file.svg",
+    url: "mailto:sivabalanjayaraman23@gmail.com",
   },
   {
-    name: 'GitHub',
-    hoverText: 'Open Sourcing',
-    icon: 'icons/github.svg',
-    url: 'https://github.com/mohitvirli',
+    name: "Phone",
+    hoverText: "+91 7339338852",
+    icon: "icons/github.svg",
+    url: "tel:+917339338852",
   },
   {
-    name: 'Spotify',
-    hoverText: 'Curated playlists',
-    icon: 'icons/spotify.svg',
-    url: 'https://open.spotify.com/user/21hr4w2hzp4ceidewwsb4bxoy',
+    name: "Resume",
+    hoverText: "Download PDF",
+    icon: "icons/file.svg",
+    url: "./sivabalanj-resume-1.pdf",
   },
-  {
-    name: 'Instagram',
-    hoverText: '@clevirli',
-    icon: 'icons/instagram.svg',
-    url: 'https://www.instagram.com/clevirli/',
-  },
-  {
-    name: 'Resume',
-    hoverText: 'Download',
-    icon: 'icons/file.svg',
-    url: './Mohit Virli - Resume.pdf',
-  }
 ];
